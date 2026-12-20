@@ -1,0 +1,142 @@
+[
+    {
+        "id": "P001",
+        "name": "Rice (1 kg)",
+        "price": 65.0,
+        "stock": 28,
+        "category": "Grocery"
+    },
+    {
+        "id": "P002",
+        "name": "Wheat Flour (1 kg)",
+        "price": 48.0,
+        "stock": 25,
+        "category": "Grocery"
+    },
+    {
+        "id": "P003",
+        "name": "Sugar (1 kg)",
+        "price": 45.0,
+        "stock": 20,
+        "category": "Grocery"
+    },
+    {
+        "id": "P004",
+        "name": "Cooking Oil (1 L)",
+        "price": 145.0,
+        "stock": 18,
+        "category": "Grocery"
+    },
+    {
+        "id": "P005",
+        "name": "Toor Dal (1 kg)",
+        "price": 160.0,
+        "stock": 15,
+        "category": "Grocery"
+    },
+    {
+        "id": "P006",
+        "name": "Tea Powder (250 g)",
+        "price": 125.0,
+        "stock": 12,
+        "category": "Grocery"
+    },
+    {
+        "id": "P007",
+        "name": "Salt (1 kg)",
+        "price": 22.0,
+        "stock": 30,
+        "category": "Grocery"
+    },
+    {
+        "id": "P008",
+        "name": "Bath Soap",
+        "price": 38.0,
+        "stock": 40,
+        "category": "Personal Care"
+    },
+    {
+        "id": "P009",
+        "name": "Shampoo (180 ml)",
+        "price": 115.0,
+        "stock": 16,
+        "category": "Personal Care"
+    },
+    {
+        "id": "P010",
+        "name": "Toothpaste (150 g)",
+        "price": 92.0,
+        "stock": 20,
+        "category": "Personal Care"
+    },
+    {
+        "id": "P011",
+        "name": "Toothbrush",
+        "price": 30.0,
+        "stock": 25,
+        "category": "Personal Care"
+    },
+    {
+        "id": "P012",
+        "name": "Washing Powder (1 kg)",
+        "price": 110.0,
+        "stock": 14,
+        "category": "Household"
+    },
+    {
+        "id": "P013",
+        "name": "Dishwash Bar",
+        "price": 25.0,
+        "stock": 30,
+        "category": "Household"
+    },
+    {
+        "id": "P014",
+        "name": "Notebook",
+        "price": 45.0,
+        "stock": 35,
+        "category": "Stationery"
+    },
+    {
+        "id": "P015",
+        "name": "Ball Pen",
+        "price": 10.0,
+        "stock": 100,
+        "category": "Stationery"
+    },
+    {
+        "id": "P016",
+        "name": "Pencil Pack",
+        "price": 25.0,
+        "stock": 40,
+        "category": "Stationery"
+    },
+    {
+        "id": "P017",
+        "name": "Milk (1 L)",
+        "price": 62.0,
+        "stock": 20,
+        "category": "Dairy"
+    },
+    {
+        "id": "P018",
+        "name": "Butter (100 g)",
+        "price": 58.0,
+        "stock": 12,
+        "category": "Dairy"
+    },
+    {
+        "id": "P019",
+        "name": "Biscuits Pack",
+        "price": 30.0,
+        "stock": 50,
+        "category": "Snacks"
+    },
+    {
+        "id": "P020",
+        "name": "Mineral Water (1 L)",
+        "price": 20.0,
+        "stock": 40,
+        "category": "Beverages"
+    }
+]

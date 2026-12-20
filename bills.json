@@ -1,0 +1,20 @@
+[
+    {
+        "bill_no": "B20261220134054079099",
+        "customer": "Rahul",
+        "date": "2026-12-20",
+        "items": [
+            {
+                "product_id": "P001",
+                "name": "Rice (1 kg)",
+                "price": 65.0,
+                "quantity": 2
+            }
+        ],
+        "subtotal": 130.0,
+        "discount": 2.6,
+        "gst_rate": 5.0,
+        "gst_amount": 6.37,
+        "total": 133.77
+    }
+]
